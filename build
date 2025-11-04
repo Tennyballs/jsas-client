@@ -1,0 +1,11 @@
+#!/bin/bash
+
+emcc source/*.c -o out/main.js \
+-O0 \
+-lwebsocket.js \
+--preload-file resources@/ \
+-sUSE_GLFW \
+-sMIN_WEBGL_VERSION=1 \
+-sMAX_WEBGL_VERSION=2 \
+-lopenal \
+-sEXPORTED_RUNTIME_METHODS="['webSockets']"
